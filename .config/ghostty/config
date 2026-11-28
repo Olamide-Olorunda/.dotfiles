@@ -4,7 +4,7 @@ font-size = 14
 background = 000000
 
 # window
-macos-titlebar-style = hidden
+#macos-titlebar-style = hidden
 macos-titlebar-proxy-icon = hidden
 window-decoration = true
 
