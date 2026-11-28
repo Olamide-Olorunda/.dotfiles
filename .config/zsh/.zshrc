@@ -22,6 +22,7 @@ alias tetris="tetriscurses"
 setopt append_history inc_append_history share_history
 
 #aliases
+alias sp="source ~/pandas-env/bin/activate"
 alias syncs="syncthing serve"
 alias dbs="cd keybr.com && DB_CL=sqlite npm start"
 alias gita="git add ."
